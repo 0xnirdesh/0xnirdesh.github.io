@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nirdesh Kumar — AI / ML Engineer Portfolio</title>
+  <meta name="description" content="Portfolio of Nirdesh Kumar — B.Tech CSE (AI & ML) student building applied ML pipelines, YOLOv8 computer vision systems, spatial databases, and GramCare AI. AWS Certified Solutions Architect – Associate." />
+  <link rel="stylesheet" href="styles.css?v=20261205b" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">NK</span>
+        <div>
+          <div class="brand-name">Nirdesh Kumar</div>
+          <div class="brand-sub">AI / ML &bull; AWS SAA</div>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#lab">AI Lab</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Stack</a>
+        <a href="#certificates">Credentials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://github.com/0xnirdesh" target="_blank" rel="noopener" class="btn btn-outline btn-sm hide-mobile">GitHub &#8599;</a>
+        <a href="https://www.linkedin.com/in/nirdesh-kumar-579217411/" target="_blank" rel="noopener" class="btn btn-outline btn-sm hide-mobile">LinkedIn &#8599;</a>
+        <a href="resume.html" class="btn btn-accent btn-sm">Resume &#8599;</a>
+        <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false">&#9776;</button>
+      </div>
+    </div>
+
+    <!-- Mobile Interactive Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer">
+      <div class="mobile-nav-grid">
+        <a href="#lab" class="mobile-nav-link">AI Lab</a>
+        <a href="#projects" class="mobile-nav-link">Projects</a>
+        <a href="#skills" class="mobile-nav-link">Tech Stack</a>
+        <a href="#certificates" class="mobile-nav-link">Credentials</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+        <a href="resume.html" class="mobile-nav-link">Resume PDF</a>
+      </div>
+      <div class="mobile-social-row">
+        <a href="https://github.com/0xnirdesh" target="_blank" rel="noopener" class="btn btn-outline btn-sm">GitHub &#8599;</a>
+        <a href="https://www.linkedin.com/in/nirdesh-kumar-579217411/" target="_blank" rel="noopener" class="btn btn-outline btn-sm">LinkedIn &#8599;</a>
+        <a href="resume.html" class="btn btn-accent btn-sm">Resume &#8599;</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- FIRST PAGE: AI LAB HERO -->
+    <section id="lab" class="hero">
+      <div class="container hero-grid">
+
+        <!-- Left Identity + Neural Mesh + Ask AI -->
+        <div class="card hero-identity">
+          <div class="neural-box">
+            <canvas id="neural-canvas"></canvas>
+            <span class="neural-tag">Neural Network &bull; 22 Nodes (Interactive)</span>
+          </div>
+
+          <div style="display:flex;flex-direction:column;gap:12px;">
+            <div class="badge-row">
+              <span class="pill pill-accent">&#9679; AI / ML &amp; Computer Vision</span>
+              <span class="pill">5th Sem &bull; Greater Noida</span>
+            </div>
+
+            <h1 class="hero-title">Engineering Applied ML, Vision &amp; Spatial Systems.</h1>
+
+            <p class="hero-desc">
+              B.Tech Computer Science (AI &amp; ML) student at I.T.S Engineering College building smart-meter anomaly models, real-time YOLOv8 traffic controllers, SQL spatial intelligence, and healthcare-tech platforms.
+            </p>
+          </div>
+
+          <div class="telemetry-strip">
+            <div class="telemetry-cell">
+              <div class="telemetry-val">0.809</div>
+              <div class="telemetry-lbl">XGB ROC-AUC</div>
+            </div>
+            <div class="telemetry-cell">
+              <div class="telemetry-val">42.3k</div>
+              <div class="telemetry-lbl">Meter Series</div>
+            </div>
+            <div class="telemetry-cell">
+              <div class="telemetry-val">YOLOv8</div>
+              <div class="telemetry-lbl">Live Vision</div>
+            </div>
+          </div>
+
+          <!-- Ask Portfolio Assistant -->
+          <div class="assistant-box">
+            <div class="assistant-head">
+              <span class="mono" style="font-weight:600;">&#8984; Ask Portfolio Assistant</span>
+              <span style="color:var(--muted);">Verified profile data</span>
+            </div>
+            <div class="prompt-chips">
+              <button class="prompt-chip active" data-topic="ml">ML metrics?</button>
+              <button class="prompt-chip" data-topic="cv">YOLOv8 traffic?</button>
+              <button class="prompt-chip" data-topic="gramcare">GramCare AI?</button>
+              <button class="prompt-chip" data-topic="cloud">AWS &amp; IIT Mandi?</button>
+              <button class="prompt-chip" data-topic="geointel">GeoIntel?</button>
+              <button class="prompt-chip" data-topic="stack">Full stack?</button>
+            </div>
+            <form id="assistant-form" style="display:flex;gap:6px;">
+              <input id="assistant-input" type="text" placeholder="Ask about XGBoost, YOLOv8, GramCare, AWS..."
+                style="flex:1;min-width:0;background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:8px 10px;color:var(--text);font-size:12px;font-family:var(--mono);outline:none;" />
+              <button type="submit" class="btn btn-outline btn-sm">Ask</button>
+            </form>
+            <div id="assistant-output" class="assistant-output">
+              GridGuardAI: XGBoost trained on 42,372 smart-meter series (100 engineered features). Test metrics @ threshold 0.60 -&gt; ROC-AUC: 0.8094, PR-AUC: 0.4369, Accuracy: 0.91.
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Interactive AI Model Showcase -->
+        <div class="card lab-panel">
+          <div class="lab-header">
+            <div>
+              <div class="lab-kicker">Interactive AI Lab</div>
+              <div style="font-size:16px;font-weight:600;margin-top:2px;">Live Simulations of Nirdesh's Systems</div>
+            </div>
+            <div class="lab-tabs" role="tablist">
+              <button class="lab-tab active" data-lab="cv">YOLOv8 Traffic</button>
+              <button class="lab-tab" data-lab="ml">GridGuard XGBoost</button>
+              <button class="lab-tab" data-lab="geo">GeoIntel Spatial</button>
+              <button class="lab-tab" data-lab="gramcare">GramCare AI</button>
+            </div>
+          </div>
+
+          <div id="lab-stage" class="lab-stage"></div>
+
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;padding-top:12px;border-top:1px solid var(--border);font-size:12px;" class="mono">
+            <span style="color:var(--muted);">Python &bull; NumPy &bull; Pandas &bull; Matplotlib &bull; scikit-learn &bull; YOLOv8 &bull; OpenCV &bull; Flask &bull; SQL &bull; AWS</span>
+            <a href="resume.html" style="color:var(--accent);font-weight:600;">Open Printable Resume &#8599;</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PROJECTS & PROOF OF WORK -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">01 / Systems &amp; Proof of Work</div>
+            <h2 class="section-title">Applied AI, Computer Vision &amp; Data Projects</h2>
+          </div>
+          <div class="section-sub">Click any screenshot to inspect full resolution</div>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- Project 1: GridGuardAI -->
+          <article class="project-card">
+            <div class="project-media">
+              <img id="gridguard-img"
+                src="assets/projects/gridguard-dashboard.jpg"
+                alt="GridGuardAI Analysis Dashboard"
+                data-lightbox="true"
+                data-modal-src="assets/projects/gridguard-dashboard.jpg"
+                data-modal-title="GridGuardAI — Risk Analysis Dashboard" />
+              <div class="project-media-tabs">
+                <button class="media-chip active"
+                  data-gg-src="assets/projects/gridguard-dashboard.jpg"
+                  data-gg-title="GridGuardAI — Risk Analysis Dashboard">Dashboard UI</button>
+                <button class="media-chip"
+                  data-gg-src="assets/projects/gridguard-training.jpg"
+                  data-gg-title="GridGuardAI — XGBoost Training & Test Metrics">Training Logs</button>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="mono" style="color:var(--accent);">In Development &bull; ML / Telemetry</span>
+                <span class="pill pill-sage">ROC-AUC 0.8094</span>
+              </div>
+              <h3 class="project-title">GridGuardAI &mdash; Electricity Theft Detection</h3>
+              <p class="project-desc">
+                Smart-meter non-technical loss detection pipeline trained on 42,372 consumption records with 100 engineered features, paired with a risk-signal analysis summary view.
+              </p>
+              <div class="project-highlights">
+                <div class="highlight-row"><span>Dataset &amp; Features</span><span>42,372 series &bull; 100 features</span></div>
+                <div class="highlight-row"><span>Test Performance</span><span>ROC-AUC 0.8094 &bull; Acc 91%</span></div>
+                <div class="highlight-row"><span>Batch Inference</span><span>500 meters in 0.19s</span></div>
+              </div>
+              <div class="project-tags">
+                <span class="tag">Python</span>
+                <span class="tag">Pandas</span>
+                <span class="tag">scikit-learn</span>
+                <span class="tag">XGBoost</span>
+                <span class="tag">Matplotlib</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: GeoIntel -->
+          <article class="project-card">
+            <div class="project-media">
+              <img src="assets/projects/geointel-map.jpg"
+                alt="GeoIntel Delhi Spatial Intelligence System"
+                data-lightbox="true"
+                data-modal-src="assets/projects/geointel-map.jpg"
+                data-modal-title="GeoIntel — Delhi Spatial Intelligence System (Flask + Leaflet)" />
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="mono" style="color:var(--accent);">Academic Project &bull; Spatial DB</span>
+                <span class="pill">Delhi GIS</span>
+              </div>
+              <h3 class="project-title">GeoIntel &mdash; Delhi Spatial Intelligence System</h3>
+              <p class="project-desc">
+                Interactive location-intelligence web app mapping Delhi wards and POI layers with configurable search radii, demographic overlays, and nearest emergency service lookups.
+              </p>
+              <div class="project-highlights">
+                <div class="highlight-row"><span>Indexed POI Layers</span><span>508 Hospitals &bull; 2,065 Bus Stops</span></div>
+                <div class="highlight-row"><span>Spatial Radius</span><span>500m &ndash; 10.0 km dynamic filter</span></div>
+                <div class="highlight-row"><span>Ward Metrics</span><span>Population, Literacy, Avg AQI</span></div>
+              </div>
+              <div class="project-tags">
+                <span class="tag">SQL</span>
+                <span class="tag">MySQL</span>
+                <span class="tag">Python</span>
+                <span class="tag">Flask</span>
+                <span class="tag">Leaflet / OSM</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Adaptive Traffic Signal Control -->
+          <article class="project-card">
+            <div class="project-placeholder">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+                <span style="color:var(--accent);">PIPELINE // REAL-TIME CV</span>
+                <span class="pill pill-danger">Ambulance Priority</span>
+              </div>
+              <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center;">
+                <div style="background:var(--surface);border:1px solid var(--border);padding:12px 6px;border-radius:8px;">
+                  <div style="color:var(--muted);font-size:11px;">Stage 01</div>
+                  <div style="margin-top:4px;font-weight:600;">Video Feed</div>
+                </div>
+                <div style="background:var(--surface);border:1px solid var(--border);padding:12px 6px;border-radius:8px;">
+                  <div style="color:var(--muted);font-size:11px;">Stage 02</div>
+                  <div style="margin-top:4px;font-weight:600;">YOLOv8 Detect</div>
+                </div>
+                <div style="background:var(--surface);border:1px solid var(--border);padding:12px 6px;border-radius:8px;">
+                  <div style="color:var(--muted);font-size:11px;">Stage 03</div>
+                  <div style="margin-top:4px;font-weight:600;">Signal Override</div>
+                </div>
+              </div>
+              <div style="color:var(--muted);font-size:11px;">
+                Dynamic red/green duration calculation from live intersection vehicle density + emergency override.
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="mono" style="color:var(--accent);">Ongoing &bull; Computer Vision</span>
+                <span class="pill pill-accent">Active Build</span>
+              </div>
+              <h3 class="project-title">Adaptive Traffic Signal Control System</h3>
+              <p class="project-desc">
+                AI-based traffic controller analyzing live intersection video feeds to adjust signal durations dynamically from vehicle density, with real-time ambulance detection priority override.
+              </p>
+              <div class="project-highlights">
+                <div class="highlight-row"><span>Input Stream</span><span>Live intersection video feed</span></div>
+                <div class="highlight-row"><span>Detection Focus</span><span>Vehicle density &amp; ambulance</span></div>
+                <div class="highlight-row"><span>Control Logic</span><span>Adaptive cycle + emergency override</span></div>
+              </div>
+              <div class="project-tags">
+                <span class="tag">Python</span>
+                <span class="tag">YOLOv8</span>
+                <span class="tag">OpenCV</span>
+                <span class="tag">Real-Time CV</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: GramCare AI -->
+          <article id="gramcare" class="project-card">
+            <div class="project-placeholder health-header-box">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+                <span style="color:var(--sage);">HEALTHCARE TECH // RURAL ACCESS</span>
+                <span class="pill pill-sage">Ongoing Development</span>
+              </div>
+              <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center;">
+                <div style="background:var(--surface);border:1px solid var(--border);padding:12px 6px;border-radius:8px;">
+                  <div style="color:var(--sage);font-size:11px;">Focus 01</div>
+                  <div style="margin-top:4px;font-weight:600;">Health Info</div>
+                </div>
+                <div style="background:var(--surface);border:1px solid var(--border);padding:12px 6px;border-radius:8px;">
+                  <div style="color:var(--sage);font-size:11px;">Focus 02</div>
+                  <div style="margin-top:4px;font-weight:600;">Rural Access</div>
+                </div>
+                <div style="background:var(--surface);border:1px solid var(--border);padding:12px 6px;border-radius:8px;">
+                  <div style="color:var(--sage);font-size:11px;">Focus 03</div>
+                  <div style="margin-top:4px;font-weight:600;">AI Assistance</div>
+                </div>
+              </div>
+              <div style="color:var(--muted);font-size:11px;">
+                Screenshots &amp; demo link space reserved &mdash; updates added as milestones are verified.
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="mono" style="color:var(--sage);">Ongoing &bull; Healthcare Technology</span>
+                <span class="pill">Rural Communities</span>
+              </div>
+              <h3 class="project-title">GramCare AI &mdash; Rural Healthcare Assistance</h3>
+              <p class="project-desc">
+                AI-based rural healthcare assistance platform designed to bridge the gap between village communities and accessible healthcare information through a simple, user-friendly digital platform.
+              </p>
+              <div class="project-highlights">
+                <div class="highlight-row"><span>Problem Focus</span><span>Access to rural healthcare info</span></div>
+                <div class="highlight-row"><span>Roadmap</span><span>Flask/SQLite base &rarr; AI info support</span></div>
+                <div class="highlight-row"><span>Media &amp; Demo</span><span>Reserved for verified release</span></div>
+              </div>
+              <div class="project-tags">
+                <span class="tag">Python</span>
+                <span class="tag">Flask</span>
+                <span class="tag">SQLite</span>
+                <span class="tag">Healthcare AI</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- TECHNICAL STACK -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">02 / Technical Matrix</div>
+            <h2 class="section-title">Tools, Frameworks &amp; Foundations</h2>
+          </div>
+          <div class="section-sub">Core stack across ML modeling, CV, databases &amp; cloud</div>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-cat">AI / ML &amp; Vision</div>
+            <div class="skill-list">
+              <span class="tag">Machine Learning</span>
+              <span class="tag">scikit-learn</span>
+              <span class="tag">XGBoost</span>
+              <span class="tag">YOLOv8</span>
+              <span class="tag">OpenCV</span>
+              <span class="tag">EDA</span>
+              <span class="tag">Data Preprocessing</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-cat">Data &amp; Visualization</div>
+            <div class="skill-list">
+              <span class="tag">NumPy</span>
+              <span class="tag">Pandas</span>
+              <span class="tag">Matplotlib</span>
+              <span class="tag">Feature Engineering</span>
+              <span class="tag">Anomaly Detection</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-cat">Languages &amp; Backend</div>
+            <div class="skill-list">
+              <span class="tag">Python</span>
+              <span class="tag">C</span>
+              <span class="tag">C++ (Foundational)</span>
+              <span class="tag">Flask</span>
+              <span class="tag">SQL</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">SQLite</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-cat">Cloud &amp; Workflow</div>
+            <div class="skill-list">
+              <span class="tag">AWS (SAA Certified)</span>
+              <span class="tag">AWS Cloud Foundations</span>
+              <span class="tag">Git</span>
+              <span class="tag">GitHub</span>
+              <span class="tag">Leaflet / GIS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VERIFIED CREDENTIALS & CERTIFICATES -->
+    <section id="certificates" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">03 / Verified Credentials</div>
+            <h2 class="section-title">Certifications, Training &amp; Leadership</h2>
+          </div>
+          <div class="section-sub">Click any certificate to inspect full document</div>
+        </div>
+
+        <div class="certs-grid">
+          <!-- AWS SAA -->
+          <article class="cert-card">
+            <div class="cert-thumb">
+              <img src="assets/certs/aws-saa.png"
+                alt="AWS Certified Solutions Architect Associate"
+                data-lightbox="true"
+                data-modal-src="assets/certs/aws-saa.png"
+                data-modal-title="AWS Certified Solutions Architect – Associate (ID: 1a8d513baf5048e487922bb39d8aca66)" />
+            </div>
+            <div class="cert-body">
+              <div class="cert-title">AWS Certified Solutions Architect &ndash; Associate</div>
+              <div class="cert-meta">Apr 2026 &ndash; Apr 2029</div>
+              <div class="cert-meta">ID: 1a8d513baf50...</div>
+              <div class="cert-actions">
+                <a href="https://aws.amazon.com/verification" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Verify &#8599;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- IIT Mandi -->
+          <article class="cert-card">
+            <div class="cert-thumb">
+              <img src="assets/certs/iit-mandi-aiml.png"
+                alt="IIT Mandi AI ML Training Certificate"
+                data-lightbox="true"
+                data-modal-src="assets/certs/iit-mandi-aiml.png"
+                data-modal-title="IIT Mandi (CCE) — 6-Day AI & ML Training Program" />
+            </div>
+            <div class="cert-body">
+              <div class="cert-title">AI &amp; ML 6-Day Training &mdash; IIT Mandi (CCE)</div>
+              <div class="cert-meta">Nov 10 &ndash; Nov 15, 2025</div>
+              <div class="cert-meta">ID: IITMANDI/CCE/25/STC-C06</div>
+              <div class="cert-actions">
+                <button class="btn btn-outline btn-sm" data-lightbox="true" data-modal-src="assets/certs/iit-mandi-aiml.png" data-modal-title="IIT Mandi (CCE) — AI & ML Training">View</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- AWS Academy -->
+          <article class="cert-card">
+            <div class="cert-thumb">
+              <img src="assets/certs/aws-cloud-foundations.png"
+                alt="AWS Academy Cloud Foundations"
+                data-lightbox="true"
+                data-modal-src="assets/certs/aws-cloud-foundations.png"
+                data-modal-title="AWS Academy Graduate — Cloud Foundations (20 Hours)" />
+            </div>
+            <div class="cert-body">
+              <div class="cert-title">AWS Academy Graduate &mdash; Cloud Foundations</div>
+              <div class="cert-meta">20 Hours &bull; Apr 2026</div>
+              <div class="cert-meta">Credly Verified Badge</div>
+              <div class="cert-actions">
+                <a href="https://www.credly.com/go/nrgMCLTz" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Credly &#8599;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- IEEE UP -->
+          <article class="cert-card">
+            <div class="cert-thumb">
+              <img src="assets/certs/ieee-up-2026.jpg"
+                alt="IEEE UP Section Leadership Meet 2026"
+                data-lightbox="true"
+                data-modal-src="assets/certs/ieee-up-2026.jpg"
+                data-modal-title="IEEE UP Section Student Branch Leadership Meet 2026" />
+            </div>
+            <div class="cert-body">
+              <div class="cert-title">IEEE UP Section Student Branch Leadership Meet</div>
+              <div class="cert-meta">Oct 31, 2026</div>
+              <div class="cert-meta">I.T.S Engineering College</div>
+              <div class="cert-actions">
+                <button class="btn btn-outline btn-sm" data-lightbox="true" data-modal-src="assets/certs/ieee-up-2026.jpg" data-modal-title="IEEE UP Section Leadership Meet 2026">View</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION & CONTACT -->
+    <section id="contact" class="section">
+      <div class="container two-col">
+        <!-- Education -->
+        <div class="card">
+          <div class="section-kicker">04 / Academic Record</div>
+          <h2 class="section-title" style="margin-bottom:10px;">Education</h2>
+
+          <div class="edu-item">
+            <div>
+              <div style="font-weight:600;font-size:14px;">B.Tech, Computer Science &amp; Engineering (AI &amp; ML)</div>
+              <div style="color:var(--muted);font-size:13px;">I.T.S Engineering College, Greater Noida</div>
+            </div>
+            <div class="mono" style="text-align:right;font-size:12px;color:var(--accent);">
+              <div>2024 &ndash; 2028</div>
+              <div style="color:var(--muted);">5th Semester</div>
+            </div>
+          </div>
+
+          <div class="edu-item">
+            <div>
+              <div style="font-weight:600;font-size:14px;">Class XII (Senior Secondary)</div>
+              <div style="color:var(--muted);font-size:13px;">Higher Secondary Education</div>
+            </div>
+            <div class="mono" style="text-align:right;font-size:12px;">
+              <div style="color:var(--accent);">75%</div>
+              <div style="color:var(--muted);">2024</div>
+            </div>
+          </div>
+
+          <div class="edu-item">
+            <div>
+              <div style="font-weight:600;font-size:14px;">Class X (Secondary)</div>
+              <div style="color:var(--muted);font-size:13px;">Secondary Education</div>
+            </div>
+            <div class="mono" style="text-align:right;font-size:12px;">
+              <div style="color:var(--accent);">83%</div>
+              <div style="color:var(--muted);">2022</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact & Resume CTA -->
+        <div class="card" style="display:flex;flex-direction:column;justify-content:space-between;">
+          <div>
+            <div class="section-kicker">05 / Connect</div>
+            <h2 class="section-title">Open to AI / ML Internships &amp; Projects</h2>
+            <p style="color:var(--muted);font-size:13px;margin-top:6px;">
+              Greater Noida, Uttar Pradesh &bull; Seeking entry-level AI/ML opportunities to contribute, learn, and build reliable real-world systems.
+            </p>
+
+            <div class="contact-links">
+              <a href="mailto:nirdesh07k@gmail.com" class="contact-tile">
+                <span class="k">Email</span>
+                <span class="v">nirdesh07k@gmail.com</span>
+              </a>
+              <a href="tel:+917056077152" class="contact-tile">
+                <span class="k">Phone</span>
+                <span class="v">+91 7056077152</span>
+              </a>
+              <a href="https://github.com/0xnirdesh" target="_blank" rel="noopener" class="contact-tile">
+                <span class="k">GitHub</span>
+                <span class="v">github.com/0xnirdesh &#8599;</span>
+              </a>
+              <a href="https://www.linkedin.com/in/nirdesh-kumar-579217411/" target="_blank" rel="noopener" class="contact-tile">
+                <span class="k">LinkedIn</span>
+                <span class="v">nirdesh-kumar &#8599;</span>
+              </a>
+            </div>
+          </div>
+
+          <div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap;">
+            <a href="resume.html" class="btn btn-accent">View / Download Designed Resume &#8599;</a>
+            <a href="https://www.linkedin.com/in/nirdesh-kumar-579217411/" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn &#8599;</a>
+            <a href="mailto:nirdesh07k@gmail.com" class="btn btn-outline">Send Email</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <span class="mono">Nirdesh Kumar &bull; AI / ML Portfolio</span>
+    <span>Matte Neural Console &bull; Built with HTML, CSS &amp; Vanilla JS</span>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox-modal" class="modal" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="modal-bar">
+        <span id="modal-title" class="mono">Preview</span>
+        <button id="modal-close" class="btn btn-outline btn-sm">Close (Esc)</button>
+      </div>
+      <div class="modal-img-wrap">
+        <img id="modal-img" src="" alt="Preview" />
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js?v=20261205b"></script>
+</body>
+</html>
